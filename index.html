@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<canvas id="bg" aria-hidden="true"></canvas>
 <header class="nav">
   <a class="brand" href="#top">Arman Suri<span>.</span></a>
   <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
@@ -15,16 +16,20 @@
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main id="top">
   <section class="hero">
-    <p class="tag">Arman Suri · IT Officer · ECE graduate</p>
-    <h1>I keep office networks and servers running, and I am learning to build hardware.</h1>
-    <p class="lead">I work as an IT Officer at Advance Group. My next focus is embedded systems and IoT.</p>
-    <p><a class="btn" href="#projects">See my work</a> <a class="btn ghost" href="#contact">Contact me</a></p>
+    <div>
+      <p class="tag">IT Officer · ECE graduate</p>
+      <h1>Arman <span>Suri</span></h1>
+      <p class="lead">I keep office networks and servers running at Advance Group, and I am building my skills in AI automation, embedded systems and IoT.</p>
+      <p><a class="btn" href="#projects">See my work</a> <a class="btn ghost" href="#contact">Contact me</a></p>
+    </div>
+    <figure class="photo"><img src="photo.jpg" alt="Portrait of Arman Suri" width="600" height="600"></figure>
   </section>
 
   <section id="about">
@@ -56,10 +61,17 @@
     </article>
     <div class="grid">
       <article class="card"><h3>Ad blocking with Pi-hole</h3><p>Ran Pi-hole in a Docker container to block advertising domains at the DNS level.</p><small>Docker · Pi-hole · DNS</small></article>
-      <article class="card"><h3>Office router build</h3><p>Configured a MikroTik RB450Gx4 from scratch in a lab before the office cutover: firewall, VPN, bandwidth queues and hotspot.</p><small>MikroTik · Networking</small></article>
-      <article class="card"><h3>PBX migration troubleshooting</h3><p>IP phones failed to register after moving from Elastix to Issabel 5. Traced it to Fail2Ban blocking the phones and fixed it by whitelisting the local subnet.</p><small>VoIP · Linux PBX</small></article>
+      <article class="card"><h3>Office router build</h3><p>Configured a MikroTik RB450Gx4 from scratch in a lab before the office cutover: firewall, VPN, bandwidth queues and hotspot.</p><details><summary>Problem and solution</summary><p><b>Need:</b> prepare a new office router without disturbing the live network.</p><p><b>Approach:</b> built and configured it in a lab before the cutover.</p></details>
+      <small>MikroTik · Networking</small></article>
+      <article class="card"><h3>PBX migration troubleshooting</h3><p>IP phones failed to register after moving from Elastix to Issabel 5. Traced it to Fail2Ban blocking the phones and fixed it by whitelisting the local subnet.</p><details><summary>Problem and solution</summary><p><b>Problem:</b> IP phones could not register after the migration.</p><p><b>Cause:</b> Fail2Ban had banned the phone IPs.</p><p><b>Fix:</b> whitelisted the local subnet.</p></details>
+      <small>VoIP · Linux PBX</small></article>
       <article class="card"><h3>Active Directory practice</h3><p>Hands-on work with domain setup, organisational units, users, group policies and file server quotas.</p><small>Windows Server</small></article>
     </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <article class="card"><h3>BSc in Electronics and Communication Engineering</h3><p>Institute of Science and Technology, Dhanmondi 27, Dhaka</p></article>
   </section>
 
   <section id="contact">
