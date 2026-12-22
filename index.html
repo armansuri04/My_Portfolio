@@ -1,10 +1,75 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arman Suri | IT Infrastructure &amp; Electronics</title>
+  <meta name="description" content="Portfolio of Arman Suri, IT Officer at Advance Group and ECE graduate working in IT infrastructure and networking, building skills in embedded systems and IoT.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, I am live on GitHub!</h1>
+<header class="nav">
+  <a class="brand" href="#top">Arman Suri<span>.</span></a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="tag">Arman Suri · IT Officer · ECE graduate</p>
+    <h1>I keep office networks and servers running, and I am learning to build hardware.</h1>
+    <p class="lead">I work as an IT Officer at Advance Group. My next focus is embedded systems and IoT.</p>
+    <p><a class="btn" href="#projects">See my work</a> <a class="btn ghost" href="#contact">Contact me</a></p>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I studied Electronics and Communication Engineering. As an IT Officer I handle IT infrastructure and network administration. I learn best by building things and testing them.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <article class="card"><h3>Networking</h3><p>MikroTik: NAT, DHCP, firewall, VPN, queues, PPPoE, hotspot, DNS blocking</p></article>
+      <article class="card"><h3>Systems</h3><p>Windows Server, Active Directory, Group Policy, File Services, Hyper-V, Docker</p></article>
+      <article class="card"><h3>Office technology</h3><p>ZKTeco biometric systems, VoIP/PBX (Issabel, Elastix)</p></article>
+      <article class="card learning"><h3>Currently working on</h3><p>AI automation. Also learning embedded electronics, IoT, circuit simulation and PCB work.</p></article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="card featured">
+      <h3>Smart Cradle</h3>
+      <p>An automated baby cradle built around an Arduino Uno. I built it on my own and programmed it in the Arduino IDE.</p>
+      <ul>
+        <li><strong>Wet detection:</strong> the wet sensor triggers a sound and light alert.</li>
+        <li><strong>Temperature control:</strong> the temperature sensor switches a fan on through a relay.</li>
+        <li><strong>Cry response:</strong> the sound sensor detects crying and a servo motor swings the cradle.</li>
+      </ul>
+      <small>Arduino Uno · C/C++ · Sensors · Servo · Relay</small>
+    </article>
+    <div class="grid">
+      <article class="card"><h3>Ad blocking with Pi-hole</h3><p>Ran Pi-hole in a Docker container to block advertising domains at the DNS level.</p><small>Docker · Pi-hole · DNS</small></article>
+      <article class="card"><h3>Office router build</h3><p>Configured a MikroTik RB450Gx4 from scratch in a lab before the office cutover: firewall, VPN, bandwidth queues and hotspot.</p><small>MikroTik · Networking</small></article>
+      <article class="card"><h3>PBX migration troubleshooting</h3><p>IP phones failed to register after moving from Elastix to Issabel 5. Traced it to Fail2Ban blocking the phones and fixed it by whitelisting the local subnet.</p><small>VoIP · Linux PBX</small></article>
+      <article class="card"><h3>Active Directory practice</h3><p>Hands-on work with domain setup, organisational units, users, group policies and file server quotas.</p><small>Windows Server</small></article>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Open to talking about IT, electronics and IoT.</p>
+    <p><a class="btn" href="mailto:ar016844@gmail.com">Email me</a> <a class="btn ghost" href="https://github.com/armansuri04">GitHub</a></p>
+  </section>
+</main>
+
+<footer>© <span id="year">2026</span> Arman Suri</footer>
+<script src="script.js"></script>
 </body>
 </html>
