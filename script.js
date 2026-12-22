@@ -37,8 +37,9 @@ function resize() {
 }
 function draw() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
-  ctx.fillStyle = ctx.strokeStyle = '#4fd1a5';
+  
   nodes.forEach((a, i) => {
+    ctx.fillStyle = ctx.strokeStyle = ['#2ee6d6', '#8b5cf6', '#ff4fa3'][i % 3];
     ctx.fillRect(a.x - 1.5, a.y - 1.5, 3, 3);
     nodes.slice(i + 1).forEach(b => {
       const d = Math.hypot(a.x - b.x, a.y - b.y);
