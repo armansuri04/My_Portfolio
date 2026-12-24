@@ -2,9 +2,383 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habibullah · Developer &amp; ML Enthusiast</title>
+  <meta name="description" content="Personal portfolio showcasing projects, skills, live GitHub activity, and interactive experiments.">
+  <meta name="theme-color" content="#0b1220">
+
+  <!-- Open Graph (update after deploying) -->
+  <meta property="og:title" content="Habibullah · Portfolio">
+  <meta property="og:description" content="Chapter-based developer portfolio with live GitHub activity, projects, interactive assistant, and terminal contact.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: matching editorial dark-slate aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheet (relative path: works on GitHub Pages, cPanel & WordPress) -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Hello, I am live on GitHub!</h1>
+  <a class="skip-link" href="#origin">Skip to main content</a>
+
+  <!-- Ambient visual layers -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="theme-wipe" id="themeWipe" aria-hidden="true"></div>
+
+  <!-- Reading progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-link" aria-label="Home">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="brand-text" id="brandText">HABIBULLAH · PORTFOLIO / 2026</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact" id="navResumeLink">Résumé</a>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="nav-cta">Hire me <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== CHAPTER 00 · HERO ==================== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="chapter-pill reveal">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span id="heroEyebrow">Chapter 00 · Portfolio / 2026</span>
+          </div>
+
+          <h1 class="hero-name reveal" id="heroName">MD HABIBULLAH</h1>
+          <p class="hero-role reveal" id="heroRole">Developer · Problem Solver · Tech Enthusiast<span class="accent-dot">.</span></p>
+          <p class="hero-tagline reveal" id="heroTagline">
+            Building clean web apps, practical software, and intelligent systems. Focused on writing maintainable code and shipping real projects.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="#ask" class="btn btn-primary">Ask Assistant <span aria-hidden="true">↴</span></a>
+            <a href="#contact" class="btn btn-secondary">Hire me <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="btn btn-ghost" id="heroResumeBtn">Résumé <span aria-hidden="true">→</span></a>
+            <a href="https://github.com/itmdhabibullah" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="heroGithubBtn">GitHub <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="hero-stats reveal" id="heroStats" aria-label="Key highlights"></div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <span class="frame-corner tl" aria-hidden="true"></span>
+            <span class="frame-corner tr" aria-hidden="true"></span>
+            <span class="frame-corner bl" aria-hidden="true"></span>
+            <span class="frame-corner br" aria-hidden="true"></span>
+
+            <div class="portrait-inner">
+              <img id="heroPortrait" src="https://github.com/itmdhabibullah.png" alt="Portrait" loading="eager">
+              <div class="portrait-fallback" id="portraitFallback" aria-hidden="true">MH</div>
+              <div class="portrait-scrim" aria-hidden="true"></div>
+              <div class="live-chip">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="liveChipText">habibullah · bangladesh</span>
+              </div>
+              <div class="availability-chip" id="availabilityChip">Open to opportunities</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-scroll-row">
+        <a href="#origin" class="scroll-cue">
+          <span>scroll</span>
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+        <span class="scroll-hint mono">Press <kbd>Ctrl</kbd>+<kbd>K</kbd> to jump anywhere</span>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 01 · ORIGIN STORY ==================== -->
+    <section id="origin" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-label"><span class="chapter-num">01</span> <span class="chapter-divider"></span> Chapter</div>
+          <h2 class="section-title">Origin Story</h2>
+        </div>
+
+        <blockquote class="origin-quote reveal" id="originQuote">
+          “Building cool stuff, one clean commit at a time.”
+        </blockquote>
+
+        <div class="origin-grid">
+          <div class="origin-text reveal" id="originParagraphs"></div>
+          <aside class="origin-facts card reveal" id="originFacts" aria-label="Quick profile facts"></aside>
+        </div>
+
+        <div class="highlights-grid" id="originHighlights"></div>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 02 · POWER LEVELS (SKILLS) ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-label"><span class="chapter-num">02</span> <span class="chapter-divider"></span> Chapter</div>
+          <h2 class="section-title">Power Levels</h2>
+          <p class="section-subtitle">
+            Skills organized by hands-on confidence — edit tiers and tools effortlessly inside <code>js/data.js</code>.
+          </p>
+        </div>
+
+        <div class="tier-list" id="skillTierList"></div>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 03 · LIVE CODE ACTIVITY ==================== -->
+    <section id="github" class="section">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <div class="chapter-label"><span class="chapter-num">03</span> <span class="chapter-divider"></span> Chapter</div>
+            <h2 class="section-title">Live Code Activity</h2>
+            <p class="section-subtitle">
+              Pulled live from the GitHub API and cached for 10 minutes, with graceful fallback if rate-limited.
+            </p>
+          </div>
+          <div class="github-meta-controls">
+            <span class="sync-badge" id="githubSyncBadge">Syncing…</span>
+            <button type="button" class="btn btn-ghost btn-sm" id="githubRefreshBtn" title="Refresh GitHub data">↻ Refresh</button>
+          </div>
+        </div>
+
+        <div class="github-panel card reveal" id="githubPanel">
+          <div class="github-skeleton">Fetching live GitHub activity…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 04 · THE ARSENAL (PROJECTS) ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-label"><span class="chapter-num">04</span> <span class="chapter-divider"></span> Chapter</div>
+          <h2 class="section-title">The Arsenal</h2>
+          <p class="section-subtitle">
+            Click any card to open the full case study — problem, solution, trade-offs, metrics, and links.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="projectFilters" role="tablist" aria-label="Filter projects by category"></div>
+
+        <div id="featuredProjectSlot" class="reveal"></div>
+        <div id="projectsGrid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 05 · ASK ASSISTANT ==================== -->
+    <section id="ask" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-label"><span class="chapter-num">05</span> <span class="chapter-divider"></span> Chapter</div>
+          <h2 class="section-title">Ask Me Anything</h2>
+          <p class="section-subtitle">
+            In a hurry? Skip the scroll and ask the portfolio assistant. Runs 100% locally — grounded strictly in <code>js/data.js</code>.
+          </p>
+        </div>
+
+        <div class="chat-shell card reveal">
+          <div class="chat-topbar">
+            <div class="chat-identity">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="mono" id="chatBotName">habib's.ai · online</span>
+            </div>
+            <span class="chat-badge mono" id="chatSubtitle">Grounded in js/data.js</span>
+          </div>
+
+          <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+
+          <div class="chat-suggestions" id="chatSuggestions"></div>
+
+          <form class="chat-form" id="chatForm">
+            <label for="chatInput" class="sr-only">Ask a question about this portfolio</label>
+            <input type="text" id="chatInput" placeholder="Ask about skills, projects, hosting, or contact…" autocomplete="off">
+            <button type="submit" class="btn btn-primary btn-sm">Ask →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 06 · SIDE QUEST ==================== -->
+    <section id="shelf" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-label"><span class="chapter-num">06</span> <span class="chapter-divider"></span> Chapter</div>
+          <h2 class="section-title" id="shelfTitle">The Side Quest Shelf</h2>
+          <p class="section-subtitle" id="shelfDesc">
+            Books, anime, tools, or inspiring resources — swap these placeholder cards inside <code>js/data.js</code>.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="shelfFilters" role="tablist" aria-label="Filter side quest shelf"></div>
+        <div class="shelf-grid" id="shelfGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== CHAPTER 07 · CONTACT TERMINAL ==================== -->
+    <section id="contact" class="section section-contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="chapter-label"><span class="chapter-num">07</span> <span class="chapter-divider"></span> Chapter</div>
+          <h2 class="section-title">Let's Build Something</h2>
+          <p class="section-subtitle" id="terminalIntro">
+            Have a project to build, a site to migrate to WordPress/cPanel, or just want to connect? Drop a line.
+          </p>
+        </div>
+
+        <div class="terminal-window card reveal">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="mono terminal-title" id="terminalTitle">contact.sh — bash</span>
+            <span class="mono terminal-hint">interactive</span>
+          </div>
+
+          <div class="terminal-body">
+            <div class="term-line">
+              <span class="term-prompt">$</span>
+              <span class="term-cmd">whoami</span>
+            </div>
+            <div class="term-output">
+              <span id="termUser">habibullah@dev:~$</span> <span class="term-accent" id="termRole">builder_and_learner</span>
+            </div>
+
+            <div class="term-line term-spacer">
+              <span class="term-prompt">$</span>
+              <button type="button" class="term-cmd-btn" id="decryptEmailBtn">cat contact.sh</button>
+            </div>
+            <div class="term-output term-decrypt-box" id="emailOutput">
+              <span class="muted">[ contact locked: click <code>cat contact.sh</code> to decrypt ]</span>
+            </div>
+
+            <div class="term-line term-spacer">
+              <span class="term-prompt">$</span>
+              <span class="term-cmd">./transmit.sh</span>
+              <span class="term-caret" aria-hidden="true">▍</span>
+            </div>
+
+            <!-- Ready for Formspree / Web3Forms / WordPress Contact Form 7 endpoint later -->
+            <form class="transmit-form" id="contactForm">
+              <div class="form-row">
+                <div class="field">
+                  <label for="senderName">Name</label>
+                  <input type="text" id="senderName" name="name" placeholder="Your name" required>
+                </div>
+                <div class="field">
+                  <label for="senderEmail">Email</label>
+                  <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="senderMessage">Message</label>
+                <textarea id="senderMessage" name="message" rows="3" placeholder="Tell me about your project or idea…" required></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Send Message →</button>
+                <span class="form-status mono" id="formStatus" aria-live="polite"></span>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="social-row reveal" id="socialRow"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono" id="footerCopy">© 2026 · MD Habibullah · Portfolio v1.0</p>
+      <p class="mono footer-mid" id="footerBuilt">Built with HTML5 · CSS3 · Vanilla JS (cPanel &amp; WP ready)</p>
+      <a href="#top" class="mono footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING BOTTOM DOCK ==================== -->
+  <nav class="floating-dock" id="floatingDock" aria-label="Quick section dock">
+    <a href="#top" data-section="top" aria-label="Home" data-label="Home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </a>
+    <a href="#origin" data-section="origin" aria-label="Origin Story" data-label="Origin">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>
+    </a>
+    <a href="#skills" data-section="skills" aria-label="Skills" data-label="Skills">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+    </a>
+    <a href="#github" data-section="github" aria-label="GitHub Activity" data-label="GitHub">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+    </a>
+    <a href="#projects" data-section="projects" aria-label="Projects" data-label="Projects">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+    </a>
+    <a href="#ask" data-section="ask" aria-label="Ask Assistant" data-label="Ask AI">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+    </a>
+    <a href="#shelf" data-section="shelf" aria-label="Side Quest Shelf" data-label="Shelf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+    </a>
+    <a href="#contact" data-section="contact" aria-label="Contact" data-label="Contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+    </a>
+  </nav>
+
+  <!-- ==================== COMMAND PALETTE TRIGGER ==================== -->
+  <button type="button" class="cmdk-trigger" id="cmdkTrigger" aria-label="Open command palette">
+    <kbd>⌘K</kbd> <span>jump</span>
+  </button>
+
+  <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeProjectModal" aria-label="Close modal">✕</button>
+      <div id="projectModalContent"></div>
+    </div>
+  </div>
+
+  <!-- ==================== COMMAND PALETTE MODAL ==================== -->
+  <div class="modal-backdrop" id="cmdkModal" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="cmdk-dialog">
+      <div class="cmdk-search-row">
+        <span class="mono muted">›</span>
+        <input type="text" id="cmdkInput" placeholder="Jump to section, project, or action…" autocomplete="off">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="cmdk-list" id="cmdkList" role="listbox"></div>
+    </div>
+  </div>
+
+  <!-- Data config first, then interactive logic -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
